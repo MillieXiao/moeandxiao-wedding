@@ -42,13 +42,18 @@ p{margin:0}
 
 /* welcome */
 .hero{position:relative;height:100svh;min-height:600px;overflow:hidden}
-.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%;-webkit-mask-image:linear-gradient(180deg,#000 78%,transparent 100%);mask-image:linear-gradient(180deg,#000 78%,transparent 100%)}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%;}
 .hero::after{content:"";position:absolute;inset:0 0 auto;height:30%;background:linear-gradient(180deg,var(--bg) 30%,rgb(247 242 235/.75) 62%,rgb(247 242 235/0));pointer-events:none}
 .welcome{position:absolute;inset:0 0 auto;padding:22px 22px 0;z-index:1}
+.cover-info{position:absolute;left:0;right:0;bottom:46px;z-index:2;text-align:center;color:#fbf8f1;text-shadow:0 1px 10px rgb(30 24 18/.55)}
+.cover-info p{margin:0}
+.cover-info .cd{font:500 15px "Cormorant SC",Georgia,serif;letter-spacing:.16em}
+.cover-info .cv{font:italic 400 18px "Cormorant Garamond",serif;margin-top:4px}
+.hero .shade{z-index:1;position:absolute;left:0;right:0;bottom:0;height:34%;background:linear-gradient(180deg,rgb(30 24 18/0),rgb(30 24 18/.5) 60%,rgb(30 24 18/.25));pointer-events:none}
 .welcome .w{font-size:clamp(34px,10vw,44px)}
 .welcome .t{font-size:22px;margin:6px 0 0 4px}
 .welcome .o{font-size:clamp(30px,9vw,40px);text-align:right;margin-top:4px}
-.who{padding:0 28px 10px;text-align:right;margin-top:-34px;position:relative}
+.who{padding:18px 28px 10px;text-align:right;position:relative}
 .who p{font-size:19px;margin:6px 0}
 .who .cap{font-size:18px;margin-right:12px}
 
@@ -106,11 +111,15 @@ p{margin:0}
 @media (min-width:960px){
   body{background:#2b2622}
   main{margin:0 0 0 auto;max-width:none;width:min(560px,42vw);min-height:100vh}
-  .side{display:block;position:fixed;left:0;top:0;bottom:0;right:min(560px,42vw);background:#3a332c url(img/embrace.jpg) 50% 30%/cover no-repeat}
+  .side{display:block;position:fixed;left:0;top:0;bottom:0;right:min(560px,42vw);background:#3a332c url(img/hero.jpg) 50% 34%/cover no-repeat}
   .side::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgb(20 16 12/0) 50%,rgb(20 16 12/.68))}
   .side .names{position:absolute;left:0;right:0;bottom:7vh;text-align:center;color:#fbf8f1;z-index:1;text-shadow:0 2px 12px rgb(0 0 0/.35)}
   .side .names b{display:block;font-weight:400;font:400 clamp(56px,5.6vw,88px)/1.1 "Pinyon Script",cursive}
-  .side .names span{font:500 clamp(16px,1.4vw,20px) "Cormorant SC",serif;letter-spacing:.18em}
+  .side .names span{display:block;font:500 clamp(16px,1.4vw,20px) "Cormorant SC",serif;letter-spacing:.18em}
+  .side .names em{display:block;font:italic 400 clamp(18px,1.6vw,24px) "Cormorant Garamond",serif;margin-top:6px}
+  .hero{height:auto;min-height:0;padding:34px 0 26px}
+  .hero img,.hero::after,.hero .shade,.cover-info{display:none}
+  .welcome{position:relative;padding:0 28px}
 }
 .dress{text-align:center;padding:46px 28px 34px}
 .dress .t{font-size:24px;margin:0}
@@ -265,7 +274,7 @@ h1:focus{outline:none}
   </defs>
 </svg>
 
-<div class="side" aria-hidden="true"><div class="names"><b>Moe &amp; Xiao</b><span>26 · 02 · 2027 · Yangon</span></div></div>
+<div class="side" aria-hidden="true"><div class="names"><b>Moe &amp; Xiao</b><span>Friday · 26 February 2027 · 6:00 pm</span><em>Crystal Ballroom · Lotte Hotel Yangon</em></div></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="relief" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7" result="wob"/><feDisplacementMap in="SourceGraphic" in2="wob" scale="1.4" xChannelSelector="R" yChannelSelector="G" result="rough"/><feTurbulence type="fractalNoise" baseFrequency="1.7" numOctaves="1" seed="3" result="grain"/><feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -2.2 0 0 0 2.05" result="gmask"/><feComposite in="rough" in2="gmask" operator="in" result="grainy"/><feGaussianBlur in="grainy" stdDeviation=".6" result="b"/><feSpecularLighting in="b" surfaceScale="2" specularConstant="1.1" specularExponent="16" lighting-color="#ffffff" result="spec"><feDistantLight azimuth="225" elevation="50"/></feSpecularLighting><feComposite in="spec" in2="grainy" operator="in" result="specin"/><feOffset in="grainy" dx=".8" dy="1.1" result="off"/><feGaussianBlur in="off" stdDeviation=".6" result="offb"/><feColorMatrix in="offb" type="matrix" values="0 0 0 0 .27  0 0 0 0 .26  0 0 0 0 .19  0 0 0 .6 0" result="shadow"/><feMerge><feMergeNode in="shadow"/><feMergeNode in="grainy"/><feMergeNode in="specin"/></feMerge></filter></svg><div class="env" id="env" role="dialog" aria-modal="true" aria-label="Wedding invitation envelope">
   <div class="liner"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><polyline points="6,0 50,90 94,0" fill="none" stroke="#cfc8b6" stroke-opacity=".8" stroke-width="1" vector-effect="non-scaling-stroke"/></svg></div>
   <div class="zoomer"><div class="card" aria-hidden="true">
@@ -313,9 +322,14 @@ h1:focus{outline:none}
   </section>
 
   <section class="hero" aria-label="Welcome">
+    <span class="shade" aria-hidden="true"></span>
     <img src="img/hero.jpg" alt="Moe and Xiao in the garden, she in a sage gown seated behind him in a sand-coloured suit" width="1334" height="2000">
     <div class="welcome">
       <h2 class="cap" style="font-weight:400;margin:0"><span class="w" style="display:block">Welcome</span><span class="t" style="display:block">to</span><span class="o" style="display:block">our wedding</span></h2>
+    </div>
+    <div class="cover-info">
+      <p class="cd">Friday · 26 February 2027 · 6:00 pm</p>
+      <p class="cv">Crystal Ballroom · Lotte Hotel Yangon</p>
     </div>
   </section>
   <div class="who">
