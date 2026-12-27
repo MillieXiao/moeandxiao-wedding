@@ -237,7 +237,9 @@ body.locked{overflow:hidden}
 .garden .cue i{display:block;width:11px;height:11px;margin:6px auto 0;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;rotate:45deg;animation:cue 1.8s ease-in-out infinite}
 @keyframes cue{50%{translate:0 5px}}
 .garden.in .gdate,.garden.in .cue{opacity:1}
-.garden .gven{font-size:12px;letter-spacing:.24em;line-height:1.9;margin-top:10px}
+.garden .gcue{bottom:3.2%;font-size:14px;letter-spacing:.24em}
+.garden .gcue span{display:inline-block;padding:9px 18px 8px;border-radius:999px;background:rgb(84 80 62/.38);border:1px solid rgb(255 255 255/.45);-webkit-backdrop-filter:blur(3px);backdrop-filter:blur(3px)}
+.garden .gcue i{width:14px;height:14px;margin-top:10px;border-width:2px}
 
 @media (prefers-reduced-motion:reduce){.env *,.env{transition-duration:.01s!important}.env .hint,.garden .cue i{animation:none}.garden .script span{clip-path:none!important;animation:none!important}.garden .gdate,.garden .cue{transition-delay:0s!important}}
 h1:focus{outline:none}
@@ -316,9 +318,8 @@ h1:focus{outline:none}
     <div class="gtext">
       <h1 class="script"><span class="w1">Moe &amp; Xiao’s</span><span class="w2">wedding</span></h1>
       <p class="gdate">Friday · 26 February 2027</p>
-      <p class="gdate gven">6:00 pm · Crystal Ballroom<br>Lotte Hotel Yangon</p>
     </div>
-    <p class="cue" aria-hidden="true">Scroll down<i></i></p>
+    <p class="cue gcue" aria-hidden="true"><span>Scroll to see more</span><i></i></p>
   </section>
 
   <section class="hero" aria-label="Welcome">
