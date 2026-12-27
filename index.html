@@ -41,9 +41,9 @@ p{margin:0}
 .lineart{stroke:var(--gold);fill:none;stroke-width:1.1;stroke-linecap:round;stroke-linejoin:round}
 
 /* welcome */
-.hero{position:relative;padding-top:64px}
-.hero img{width:100%;height:auto;aspect-ratio:1334/2000;object-fit:cover;-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 14%,#000 70%,transparent 98%);mask-image:linear-gradient(180deg,transparent 0,#000 14%,#000 70%,transparent 98%)}
-.hero::after{content:"";position:absolute;inset:0 0 auto;height:31%;background:linear-gradient(180deg,var(--bg) 30%,rgb(247 242 235/.75) 62%,rgb(247 242 235/0));pointer-events:none}
+.hero{position:relative;height:100svh;min-height:600px;overflow:hidden}
+.hero img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;object-position:60% 40%;-webkit-mask-image:linear-gradient(180deg,#000 78%,transparent 100%);mask-image:linear-gradient(180deg,#000 78%,transparent 100%)}
+.hero::after{content:"";position:absolute;inset:0 0 auto;height:30%;background:linear-gradient(180deg,var(--bg) 30%,rgb(247 242 235/.75) 62%,rgb(247 242 235/0));pointer-events:none}
 .welcome{position:absolute;inset:0 0 auto;padding:22px 22px 0;z-index:1}
 .welcome .w{font-size:clamp(34px,10vw,44px)}
 .welcome .t{font-size:22px;margin:6px 0 0 4px}
@@ -102,6 +102,16 @@ p{margin:0}
 /* couple */
 
 /* address */
+.side{display:none}
+@media (min-width:960px){
+  body{background:#2b2622}
+  main{margin:0 0 0 auto;max-width:none;width:min(560px,42vw);min-height:100vh}
+  .side{display:block;position:fixed;left:0;top:0;bottom:0;right:min(560px,42vw);background:#3a332c url(img/embrace.jpg) 50% 30%/cover no-repeat}
+  .side::after{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgb(20 16 12/0) 50%,rgb(20 16 12/.68))}
+  .side .names{position:absolute;left:0;right:0;bottom:7vh;text-align:center;color:#fbf8f1;z-index:1;text-shadow:0 2px 12px rgb(0 0 0/.35)}
+  .side .names b{display:block;font-weight:400;font:400 clamp(56px,5.6vw,88px)/1.1 "Pinyon Script",cursive}
+  .side .names span{font:500 clamp(16px,1.4vw,20px) "Cormorant SC",serif;letter-spacing:.18em}
+}
 .dress{text-align:center;padding:46px 28px 34px}
 .dress .t{font-size:24px;margin:0}
 .dress h3{font:400 30px/1.2 "Cormorant Garamond",serif;margin:14px 0 6px}
@@ -218,6 +228,7 @@ body.locked{overflow:hidden}
 .garden .cue i{display:block;width:11px;height:11px;margin:6px auto 0;border-right:1.5px solid currentColor;border-bottom:1.5px solid currentColor;rotate:45deg;animation:cue 1.8s ease-in-out infinite}
 @keyframes cue{50%{translate:0 5px}}
 .garden.in .gdate,.garden.in .cue{opacity:1}
+.garden .gven{font-size:12px;letter-spacing:.24em;line-height:1.9;margin-top:10px}
 
 @media (prefers-reduced-motion:reduce){.env *,.env{transition-duration:.01s!important}.env .hint,.garden .cue i{animation:none}.garden .script span{clip-path:none!important;animation:none!important}.garden .gdate,.garden .cue{transition-delay:0s!important}}
 h1:focus{outline:none}
@@ -254,6 +265,7 @@ h1:focus{outline:none}
   </defs>
 </svg>
 
+<div class="side" aria-hidden="true"><div class="names"><b>Moe &amp; Xiao</b><span>26 · 02 · 2027 · Yangon</span></div></div>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><filter id="relief" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB"><feTurbulence type="fractalNoise" baseFrequency=".9" numOctaves="2" seed="7" result="wob"/><feDisplacementMap in="SourceGraphic" in2="wob" scale="1.4" xChannelSelector="R" yChannelSelector="G" result="rough"/><feTurbulence type="fractalNoise" baseFrequency="1.7" numOctaves="1" seed="3" result="grain"/><feColorMatrix in="grain" type="matrix" values="0 0 0 0 0  0 0 0 0 0  0 0 0 0 0  -2.2 0 0 0 2.05" result="gmask"/><feComposite in="rough" in2="gmask" operator="in" result="grainy"/><feGaussianBlur in="grainy" stdDeviation=".6" result="b"/><feSpecularLighting in="b" surfaceScale="2" specularConstant="1.1" specularExponent="16" lighting-color="#ffffff" result="spec"><feDistantLight azimuth="225" elevation="50"/></feSpecularLighting><feComposite in="spec" in2="grainy" operator="in" result="specin"/><feOffset in="grainy" dx=".8" dy="1.1" result="off"/><feGaussianBlur in="off" stdDeviation=".6" result="offb"/><feColorMatrix in="offb" type="matrix" values="0 0 0 0 .27  0 0 0 0 .26  0 0 0 0 .19  0 0 0 .6 0" result="shadow"/><feMerge><feMergeNode in="shadow"/><feMergeNode in="grainy"/><feMergeNode in="specin"/></feMerge></filter></svg><div class="env" id="env" role="dialog" aria-modal="true" aria-label="Wedding invitation envelope">
   <div class="liner"><svg viewBox="0 0 100 100" preserveAspectRatio="none"><polyline points="6,0 50,90 94,0" fill="none" stroke="#cfc8b6" stroke-opacity=".8" stroke-width="1" vector-effect="non-scaling-stroke"/></svg></div>
   <div class="zoomer"><div class="card" aria-hidden="true">
@@ -295,6 +307,7 @@ h1:focus{outline:none}
     <div class="gtext">
       <h1 class="script"><span class="w1">Moe &amp; Xiao’s</span><span class="w2">wedding</span></h1>
       <p class="gdate">Friday · 26 February 2027</p>
+      <p class="gdate gven">6:00 pm · Crystal Ballroom<br>Lotte Hotel Yangon</p>
     </div>
     <p class="cue" aria-hidden="true">Scroll down<i></i></p>
   </section>
@@ -382,13 +395,13 @@ h1:focus{outline:none}
     <span class="rule" aria-hidden="true"></span>
     <p class="cap t">Dress code</p>
     <p class="code">Garden formal</p>
-    <p class="lead">We would love to see you in soft garden tones.</p>
+    <p class="lead">We would love to see you in these garden tones.</p>
     <ul class="swatches">
-      <li><i style="background:#b5b2a0"></i>Sage</li>
-      <li><i style="background:#8c8f71"></i>Olive</li>
-      <li><i style="background:#efe8da"></i>Ivory</li>
-      <li><i style="background:#e2cfae"></i>Champagne</li>
-      <li><i style="background:linear-gradient(135deg,#d2b783,#a5844f)"></i>Gold</li>
+      <li><i style="background:#5d333d"></i>Plum</li>
+      <li><i style="background:#8d8d5b"></i>Olive</li>
+      <li><i style="background:#f6f6ee"></i>Ivory</li>
+      <li><i style="background:#4c362b"></i>Chocolate</li>
+      <li><i style="background:#9e7676"></i>Dusty rose</li>
     </ul>
   </section>
 
