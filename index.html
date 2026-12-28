@@ -98,7 +98,11 @@ p{margin:0}
 .when .t{font-size:26px}
 .when .slash{font-size:20px;margin:4px 0}
 .when .cap{font-size:22px}
-.when .d{margin-top:22px;font:400 22px/1.5 "Cormorant Garamond",serif}
+.when .d{margin-top:18px;font:400 22px/1.5 "Cormorant Garamond",serif;color:var(--ink)}
+.when .d span,.when .d b{display:block}
+.when .dw{font-size:24px}
+.when .dd{font-weight:600;font-size:clamp(30px,8.6vw,36px);line-height:1.15;margin:2px 0}
+.when .dt{font-weight:600;font-size:30px}
 .when .en{font-style:italic;color:var(--soft);margin-top:8px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:4px;border:0;cursor:pointer;text-decoration:none;font:500 17px "Cormorant Garamond",serif;background:var(--taupe);color:#fff;letter-spacing:.03em}
 .btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
@@ -135,8 +139,8 @@ p{margin:0}
 .addr .t{font-size:26px}
 .addr .slash{font-size:20px;margin:4px 0}
 .addr .cap{font-size:22px}
-.addr h3{font:400 26px/1.2 "Cormorant Garamond",serif;margin:22px 0 4px}
-.addr .full{color:var(--soft);font-size:15px;max-width:30ch;margin-left:auto}
+.addr h3{font:600 clamp(28px,8vw,33px)/1.2 "Cormorant Garamond",serif;margin:18px 0 8px;color:var(--ink)}
+.addr .full{color:var(--ink);font-size:17px;line-height:1.55;max-width:30ch;margin-left:auto}
 .addr .btns{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;margin-top:18px}
 
 /* rsvp */
@@ -400,10 +404,8 @@ h1:focus{outline:none}
       <div><b id="cd-s">0</b><small>sec</small></div>
     </div>
     <div class="when">
-      <p class="cap t">Wedding day</p>
-      <p class="slash">/</p>
-      <p class="cap">Time</p>
-      <p class="d">Friday<br>26 February 2027<br>6:00 pm</p>
+      <p class="cap t">Day &amp; Time</p>
+      <p class="d"><span class="dw">Friday</span><b class="dd">26 February 2027</b><span class="dt">6:00 pm</span></p>
       <a class="btn ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Moe%20%26%20Xiao%E2%80%99s%20wedding&amp;dates=20270226T180000/20270226T220000&amp;ctz=Asia/Yangon&amp;location=Crystal%20Ballroom%2C%20Lotte%20Hotel%20Yangon&amp;details=Wedding%20of%20Moe%20Sat%20Phyo%20Han%20and%20Yee%20Yee%20Mon" target="_blank" rel="noopener">Add to calendar</a>
     </div>
   </section>
