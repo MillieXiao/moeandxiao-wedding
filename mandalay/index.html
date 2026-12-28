@@ -51,7 +51,7 @@ p{margin:0}
 .cover-info .cv{font:italic 400 18px "Cormorant Garamond",serif;margin-top:4px}
 .hero .shade{z-index:1;position:absolute;left:0;right:0;bottom:0;height:34%;background:linear-gradient(180deg,rgb(30 24 18/0),rgb(30 24 18/.5) 60%,rgb(30 24 18/.25));pointer-events:none}
 .welcome .w{font-size:clamp(34px,10vw,44px)}
-.welcome .t{font-size:22px;margin:6px 0 0 4px}
+.welcome .t{font-size:22px;margin:6px 0 0;text-align:center}
 .welcome .o{font-size:clamp(30px,9vw,40px);text-align:right;margin-top:4px}
 .who{padding:18px 28px 10px;text-align:right;position:relative}
 .who p{font-size:19px;margin:6px 0}
@@ -98,7 +98,11 @@ p{margin:0}
 .when .t{font-size:26px}
 .when .slash{font-size:20px;margin:4px 0}
 .when .cap{font-size:22px}
-.when .d{margin-top:22px;font:400 22px/1.5 "Cormorant Garamond",serif}
+.when .d{margin-top:18px;font:400 22px/1.5 "Cormorant Garamond",serif;color:var(--ink)}
+.when .d span,.when .d b{display:block}
+.when .dw{font-size:24px}
+.when .dd{font-weight:600;font-size:clamp(30px,8.6vw,36px);line-height:1.15;margin:2px 0}
+.when .dt{font-weight:600;font-size:30px}
 .when .en{font-style:italic;color:var(--soft);margin-top:8px}
 .btn{display:inline-flex;align-items:center;justify-content:center;min-height:44px;padding:0 20px;border-radius:4px;border:0;cursor:pointer;text-decoration:none;font:500 17px "Cormorant Garamond",serif;background:var(--taupe);color:#fff;letter-spacing:.03em}
 .btn.ghost{background:transparent;color:var(--ink);box-shadow:inset 0 0 0 1px var(--line)}
@@ -135,8 +139,8 @@ p{margin:0}
 .addr .t{font-size:26px}
 .addr .slash{font-size:20px;margin:4px 0}
 .addr .cap{font-size:22px}
-.addr h3{font:400 26px/1.2 "Cormorant Garamond",serif;margin:22px 0 4px}
-.addr .full{color:var(--soft);font-size:15px;max-width:30ch;margin-left:auto}
+.addr h3{font:600 clamp(28px,8vw,33px)/1.2 "Cormorant Garamond",serif;margin:18px 0 8px;color:var(--ink)}
+.addr .full{color:var(--ink);font-size:17px;line-height:1.55;max-width:30ch;margin-left:auto}
 .addr .btns{display:flex;gap:10px;justify-content:flex-end;flex-wrap:wrap;margin-top:18px}
 
 /* rsvp */
@@ -334,7 +338,7 @@ h1:focus{outline:none}
   <section class="garden" id="garden" aria-label="Moe and Xiao’s wedding">
     <img class="gv" src="img/m-scene.jpg" alt="">
     <div class="gtext">
-      <h1 class="script"><span class="w1">Moe &amp; Xiao’s</span><span class="w2">wedding</span></h1>
+      <h1 class="script"><span class="w1">Moe &amp; Xiao’s</span><span class="w2">Wedding</span></h1>
       <p class="gdate">Sunday · 21 February 2027</p>
       <p class="gdate gq">Two hearts · One love · One beautiful journey</p>
     </div>
@@ -411,10 +415,8 @@ h1:focus{outline:none}
       <div><b id="cd-s">0</b><small>sec</small></div>
     </div>
     <div class="when">
-      <p class="cap t">Wedding day</p>
-      <p class="slash">/</p>
-      <p class="cap">Time</p>
-      <p class="d">Sunday<br>21 February 2027<br>5:00 pm</p>
+      <p class="cap t">Day &amp; Time</p>
+      <p class="d"><span class="dw">Sunday</span><b class="dd">21 February 2027</b><span class="dt">5:00 pm</span></p>
       <a class="btn ghost" href="https://calendar.google.com/calendar/render?action=TEMPLATE&amp;text=Moe%20%26%20Xiao%E2%80%99s%20wedding&amp;dates=20270221T170000/20270221T210000&amp;ctz=Asia/Yangon&amp;location=Yadanarbon%20Hall%2C%20Mandalay&amp;details=Wedding%20of%20Moe%20Sat%20Phyo%20Han%20and%20Yee%20Yee%20Mon" target="_blank" rel="noopener">Add to calendar</a>
     </div>
   </section>
@@ -436,9 +438,7 @@ h1:focus{outline:none}
   </section>
 
   <section class="addr" aria-label="Wedding venue">
-    <p class="cap t">Wedding venue</p>
-    <p class="slash">/</p>
-    <p class="cap">Address</p>
+    <p class="cap t">Venue</p>
     <h3>Yadanarbon Hall<br>Mandalay</h3>
     <div class="btns">
       <a class="btn" href="https://www.google.com/maps/search/?api=1&amp;query=Yadanarbon%20Hall%20Mandalay" target="_blank" rel="noopener">Open in Google Maps</a>
